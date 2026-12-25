@@ -19,6 +19,33 @@ export function Navbar() {
   const location = useLocation();
   const isHome = location.pathname === "/";
 
+  if (isHome) {
+    return (
+      <header className="sticky top-0 z-40 border-b border-white/[.08] bg-[#0b0e0c]/95 text-white backdrop-blur-xl">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="flex h-[72px] items-center justify-between gap-5">
+            <Link to="/" className="flex shrink-0 items-center gap-3" aria-label="Neymar eras, início">
+              <img src="/images/neymar-barcelona-2015.jpg" alt="" className="h-10 w-10 rounded-xl border border-white/15 object-cover object-[center_20%]" />
+              <span className="leading-none">
+                <span className="block text-[15px] font-black tracking-[.12em] text-white">NEYMAR</span>
+                <span className="mt-1 block text-[9px] font-semibold uppercase tracking-[.24em] text-[#8c968d]">Arquivo de eras</span>
+              </span>
+            </Link>
+            <nav aria-label="Navegação principal" className="hidden items-center gap-8 md:flex">
+              <a href="#eras" className="text-[13px] font-semibold text-[#b6beb7] transition-colors hover:text-white">As eras</a>
+              <a href="#videos" className="text-[13px] font-semibold text-[#b6beb7] transition-colors hover:text-white">Vídeos</a>
+              <a href="#placar" className="text-[13px] font-semibold text-[#b6beb7] transition-colors hover:text-white">Votação</a>
+              <a href="#metodologia" className="text-[13px] font-semibold text-[#b6beb7] transition-colors hover:text-white">Como escolher</a>
+            </nav>
+            <a href="#eras" className="inline-flex h-10 items-center gap-2 rounded-full border border-white/15 px-4 text-xs font-bold text-white transition-colors hover:border-[#c8ff41]/60 hover:text-[#c8ff41]">
+              Escolher era <span aria-hidden>↗</span>
+            </a>
+          </div>
+        </div>
+      </header>
+    );
+  }
+
   return (
     <header className="sticky top-0 z-40 bg-white border-b border-paper-deep">
       <div className="max-w-[1400px] mx-auto px-5 sm:px-10">

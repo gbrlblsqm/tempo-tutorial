@@ -11,6 +11,8 @@ interface FilterChipProps {
 /**
  * FilterChip — Airbnb-style.
  * White pill with grey border. Active flips to ink-bordered pill.
+ * The canvas for this component is at tempo/designs/design-system/badges-and-filter-chips/index.canvas.tsx.
+ * If you adjust this component in any way, ensure the canvas and its asset declaration stay consistent.
  */
 export function FilterChip({
   label,

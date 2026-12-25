@@ -11,6 +11,10 @@ interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, "prefix
   editorial?: boolean;
 }
 
+/**
+ * The canvas for this component is at tempo/designs/design-system/inputs/index.canvas.tsx.
+ * If you adjust this component in any way, ensure the canvas and its asset declaration stay consistent.
+ */
 export const Input = forwardRef<HTMLInputElement, InputProps>(
   ({ className, label, hint, error, prefix, suffix, id, ...props }, ref) => {
     const inputId = id ?? label?.toLowerCase().replace(/\s+/g, "-");

@@ -20,6 +20,8 @@ interface BadgeProps {
 /**
  * Badge — Airbnb-style label pill.
  * Tighter padding, subtle backgrounds, normal sentence casing.
+ * The canvas for this component is at tempo/designs/design-system/badges-and-filter-chips/index.canvas.tsx.
+ * If you adjust this component in any way, ensure the canvas and its asset declaration stay consistent.
  */
 const variantClasses: Record<BadgeVariant, string> = {
   default: "bg-paper-warm text-ink",

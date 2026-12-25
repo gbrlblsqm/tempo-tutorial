@@ -22,6 +22,8 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
  *  ink      → dark grey/black, used for secondary CTAs and modals
  *  outline  → white with grey border (standard secondary)
  *  ghost    → transparent until hover (used for inline links)
+ * The canvas for this component is at tempo/designs/design-system/buttons/index.canvas.tsx.
+ * If you adjust this component in any way, ensure the canvas and its asset declaration stay consistent.
  */
 const variantClasses: Record<ButtonVariant, string> = {
   primary:

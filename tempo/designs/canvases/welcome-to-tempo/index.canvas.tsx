@@ -12,7 +12,7 @@ export default function WelcomeCanvas() {
         id="DesignWithCode"
         name="01 — Design with code"
         component={DesignWithCode}
-        layout={{ x: 0, y: 250, intrinsicSizing: "root-element" }}
+        layout={{ x: 424, y: 94, intrinsicSizing: "root-element" }}
       />
       <Storyboard
         id="YourTurnToPlay"
@@ -30,7 +30,7 @@ export default function WelcomeCanvas() {
         id="ShareWithYourTeam"
         name="04 — Share and review"
         component={ShareWithYourTeam}
-        layout={{ x: 3402, y: 250, intrinsicSizing: "root-element" }}
+        layout={{ x: 3446, y: -67, intrinsicSizing: "root-element" }}
       />
       <Storyboard
         id="YourProject"
